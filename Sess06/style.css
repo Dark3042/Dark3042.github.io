@@ -1,0 +1,181 @@
+.my-body-background {
+    background-color:#e8ecf1;
+}
+
+.cont-height {
+    height: 300px;
+    margin-top: 70px;
+}
+
+.header-p {
+    white-space: pre-line;
+}
+
+.my-btn-style {
+    height: 20px;
+    font-size: smaller;
+    display: flex;
+    align-items: center;
+}
+
+.my-padd {
+    padding-left: 20px;
+}
+
+.my-width {
+    width: 75%;
+}
+
+.flex-boxes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.card-w {
+   width: 350px;
+   transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card-w:hover {
+   transform: translateY(-5px);
+   
+   box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15); 
+}
+
+.stat-box {
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    background-color: #f8f9fa;
+    min-height: 62px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 140px;
+}
+
+.stat-box h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.stat-box small {
+    font-size: 9px;
+}
+
+
+
+.registration-section {
+    max-width: 692px;
+    margin: 0 auto 30px;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 5px;
+}
+
+.registration-content h2 {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.registration-content > p {
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+
+.registration-content hr {
+    margin: 10px 0 20px;
+}
+
+.form-fieldset {
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    padding: 20px 15px 15px;
+    margin-bottom: 20px;
+    background-color: #fcfcfe;
+}
+
+.form-fieldset legend {
+    float: none;
+    width: auto;
+    padding: 0 10px;
+    margin-left: 0;
+    margin-bottom: 0;
+    color: #0d6efd;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.form-fieldset .form-label {
+    font-size: 10px;
+    margin-bottom: 4px;
+}
+
+.form-fieldset .form-control,
+.form-fieldset .form-select {
+    font-size: 11px;
+    padding: 5px 8px;
+}
+
+.form-fieldset textarea {
+    min-height: 56px;
+}
+
+.form-fieldset .form-check-label {
+    font-size: 10px;
+}
+
+.form-fieldset .form-check-input {
+    margin-top: 3px;
+}
+
+.form-fieldset .form-switch {
+    padding-left: 2.5em;
+}
+
+.registration-content .btn {
+    font-size: 10px;
+}
+
+.submit-button {
+    width: 153px;
+}
+
+footer {
+    padding: 17px 10px;
+    margin-top: 30px;
+}
+
+footer small {
+    font-size: 9px;
+    color: #adb5bd;
+}
+
+@media (max-width: 991.98px) {
+    .my-width {
+        width: 92%; 
+        padding-bottom: 20px;
+    }
+
+    .card-w {
+        width: 100%;
+    }
+
+    .form-field-half {
+        width: 100%;
+    }
+
+    .cont-height {
+        margin-top: 20px;
+        height: auto;
+    }
+
+    .flex-boxes {
+        width: 92%;
+        margin: auto;
+    }
+}

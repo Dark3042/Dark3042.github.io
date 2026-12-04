@@ -8,30 +8,47 @@ body {
     line-height: 1.6;
 }
 
-/* Фіксована навігаційна панель */
+/* Фіксована навігаційна панель з Flexbox */
 nav {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     /* Градієнт: зверху темно-зелений, в середині чорний, внизу знову темно-зелений */
-    background: linear-gradient(to bottom, #137745, #137745, #121212,#121212,#137745, #137745);
+    background: linear-gradient(to bottom, #137745, #137745, #121212, #121212, #137745, #137745);
     padding: 16px 0;
-    text-align: center;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
     z-index: 1000;
+
+    /* Вирівнювання елементів меню та орнаменту по центру */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Стиль для орнаменту */
+.ornament {
+    color: #ff5252;
+    font-size: 13px;
+    letter-spacing: 4px;
 }
 
 nav a {
     color: #ff5252; /* Червоні посилання */
     text-decoration: none;
     font-weight: bold;
-    margin: 0 10px;
 }
 
 nav a:hover {
     color: #ff867f;
     text-decoration: underline;
+}
+
+/* Розділювачі між посиланнями */
+.nav-sep {
+    color: #ff5252;
+    font-weight: bold;
 }
 
 /* Головний контейнер */
